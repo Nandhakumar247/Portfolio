@@ -1,0 +1,1867 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Nandhakumar Ganapathy — Laravel Developer. Building scalable Laravel backends, RESTful APIs, React interfaces, and reliable AWS email systems.">
+    <meta name="author" content="Nandhakumar Ganapathy">
+    <meta property="og:title" content="Nandhakumar Ganapathy — Laravel Developer">
+    <meta property="og:description" content="Building scalable Laravel backends, RESTful APIs, React interfaces, and reliable AWS email systems.">
+    <meta property="og:type" content="website">
+    <title>Nandhakumar Ganapathy — Laravel Developer</title>
+
+    <script>
+        (() => {
+            try {
+                const stored = localStorage.getItem('theme');
+                const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+                const useDark = stored ? stored === 'dark' : !prefersLight;
+                document.documentElement.classList.toggle('dark', useDark);
+            } catch {
+                document.documentElement.classList.add('dark');
+            }
+        })();
+    </script>
+
+    <link rel="preload" as="style" href="./build/assets/app-B2romwbh.css" /><link rel="modulepreload" as="script" href="./build/assets/app-DHy6J9_Y.js" /><link rel="stylesheet" href="./build/assets/app-B2romwbh.css" /><script type="module" src="./build/assets/app-DHy6J9_Y.js"></script><link rel="stylesheet" href="./build/assets/fonts-DJjf8b9_.css" />
+</head>
+
+<body class="font-sans">
+    <a href="#main-content"
+        class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:bg-rose-600 focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white focus:outline-none">
+        Skip to content
+    </a>
+
+    
+    <header
+        class="sticky top-0 z-40 border-b border-zinc-200/80 bg-[#f7f6f2]/85 backdrop-blur-md dark:border-white/10 dark:bg-[#090b10]/80">
+        <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
+            <a href="#top"
+                class="flex items-center gap-2.5 text-sm font-semibold tracking-tight text-zinc-900 dark:text-white">
+                <span
+                    class="flex size-8 items-center justify-center rounded-lg bg-zinc-900 font-mono text-xs font-bold text-white shadow-sm dark:bg-rose-500">
+                    NG
+                </span>
+                <span class="hidden sm:inline">Nandhakumar Ganapathy</span>
+            </a>
+
+            <nav aria-label="Primary navigation" class="hidden items-center gap-6 md:flex">
+                <a data-nav-link href="#about"
+                    class="text-sm font-medium text-zinc-600 transition-colors hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-white">About</a>
+                <a data-nav-link href="#skills"
+                    class="text-sm font-medium text-zinc-600 transition-colors hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-white">Skills</a>
+                <a data-nav-link href="#experience"
+                    class="text-sm font-medium text-zinc-600 transition-colors hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-white">Experience</a>
+                <a data-nav-link href="#projects"
+                    class="text-sm font-medium text-zinc-600 transition-colors hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-white">Projects</a>
+                <a data-nav-link href="#education"
+                    class="text-sm font-medium text-zinc-600 transition-colors hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-white">Education</a>
+                <a data-nav-link href="#contact"
+                    class="text-sm font-medium text-zinc-600 transition-colors hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-white">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-2">
+                <button type="button" data-theme-toggle aria-label="Toggle theme" aria-pressed="true"
+                    class="inline-flex size-9 cursor-pointer items-center justify-center rounded-lg border border-zinc-200 bg-white text-zinc-700 transition hover:border-zinc-300 hover:bg-zinc-50 dark:border-white/10 dark:bg-white/5 dark:text-zinc-300 dark:hover:border-white/20 dark:hover:bg-white/10">
+                    <svg class="hidden size-4 dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4" />
+                        <path
+                            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+                    </svg>
+                    <svg class="size-4 dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                    </svg>
+                </button>
+
+                <a href="#contact"
+                    class="hidden rounded-lg bg-zinc-900 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-zinc-800 sm:inline-flex dark:bg-rose-500 dark:hover:bg-rose-400">
+                    Hire Me
+                </a>
+
+                <button type="button" data-mobile-menu-trigger aria-expanded="false" aria-controls="mobile-nav"
+                    aria-label="Toggle navigation menu"
+                    class="inline-flex size-9 cursor-pointer items-center justify-center rounded-lg border border-zinc-200 bg-white text-zinc-700 md:hidden dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                    <svg data-icon-open class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <path d="M4 7h16M4 12h16M4 17h16" />
+                    </svg>
+                    <svg data-icon-close class="hidden size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <path d="M6 6l12 12M18 6l-12 12" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <nav id="mobile-nav" data-mobile-menu-panel aria-label="Mobile navigation"
+            class="hidden border-t border-zinc-200 bg-[#f7f6f2] px-5 py-4 md:hidden dark:border-white/10 dark:bg-[#090b10]">
+            <div class="flex flex-col gap-3">
+                <a href="#about"
+                    class="rounded-lg px-2 py-1.5 text-sm font-medium text-zinc-700 hover:bg-zinc-200/60 dark:text-zinc-300 dark:hover:bg-white/5">About</a>
+                <a href="#skills"
+                    class="rounded-lg px-2 py-1.5 text-sm font-medium text-zinc-700 hover:bg-zinc-200/60 dark:text-zinc-300 dark:hover:bg-white/5">Skills</a>
+                <a href="#experience"
+                    class="rounded-lg px-2 py-1.5 text-sm font-medium text-zinc-700 hover:bg-zinc-200/60 dark:text-zinc-300 dark:hover:bg-white/5">Experience</a>
+                <a href="#projects"
+                    class="rounded-lg px-2 py-1.5 text-sm font-medium text-zinc-700 hover:bg-zinc-200/60 dark:text-zinc-300 dark:hover:bg-white/5">Projects</a>
+                <a href="#education"
+                    class="rounded-lg px-2 py-1.5 text-sm font-medium text-zinc-700 hover:bg-zinc-200/60 dark:text-zinc-300 dark:hover:bg-white/5">Education</a>
+                <a href="#contact"
+                    class="rounded-lg px-2 py-1.5 text-sm font-medium text-zinc-700 hover:bg-zinc-200/60 dark:text-zinc-300 dark:hover:bg-white/5">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        
+        <section id="top" class="relative overflow-hidden border-b border-zinc-200/80 dark:border-white/10">
+            <div class="hero-grid pointer-events-none absolute inset-0" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute -top-24 right-0 size-[32rem] rounded-full bg-rose-500/10 blur-3xl dark:bg-rose-500/15"
+                aria-hidden="true"></div>
+            <div class="pointer-events-none absolute bottom-0 -left-24 size-[24rem] rounded-full bg-amber-500/10 blur-3xl dark:bg-amber-500/10"
+                aria-hidden="true"></div>
+
+            <div
+                class="relative mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 sm:px-8 lg:grid-cols-12 lg:gap-10 lg:py-24">
+                <div class="flex flex-col items-start gap-6 lg:col-span-7">
+                    <div
+                        class="inline-flex items-center gap-2 rounded-full border border-emerald-600/20 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-800 dark:border-emerald-400/25 dark:bg-emerald-500/10 dark:text-emerald-300">
+                        <span class="relative flex size-2">
+                            <span
+                                class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-75"></span>
+                            <span class="relative inline-flex size-2 rounded-full bg-emerald-500"></span>
+                        </span>
+                        <span>Open to Laravel &amp; Full-Stack Opportunities</span>
+                    </div>
+
+                    <div class="flex flex-col gap-3">
+                        <p
+                            class="font-mono text-xs font-semibold tracking-[0.2em] text-rose-600 uppercase dark:text-rose-400">
+                            Laravel Developer &middot; Salem, Tamil Nadu
+                        </p>
+                        <h1
+                            class="text-4xl font-bold tracking-tight text-zinc-950 sm:text-5xl lg:text-6xl dark:text-white">
+                            Nandhakumar Ganapathy
+                        </h1>
+                        <p class="max-w-xl text-base leading-relaxed text-zinc-600 sm:text-lg dark:text-zinc-300">
+                            Building scalable Laravel backends, RESTful APIs, React interfaces, and reliable AWS email systems.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-3">
+                        <a href="#projects"
+                            class="inline-flex items-center gap-2 rounded-xl bg-zinc-900 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-zinc-800 dark:bg-rose-500 dark:hover:bg-rose-400">
+                            <span>View Projects</span>
+                            <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14M13 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                        <a href="#contact"
+                            class="inline-flex items-center gap-2 rounded-xl border border-zinc-300 bg-white px-5 py-3 text-sm font-semibold text-zinc-800 transition hover:border-zinc-400 hover:bg-zinc-50 dark:border-white/15 dark:bg-white/5 dark:text-zinc-100 dark:hover:border-white/30 dark:hover:bg-white/10">
+                            Get in Touch
+                        </a>
+                    </div>
+
+                    <div
+                        class="flex flex-wrap items-center gap-x-5 gap-y-2 pt-1 text-sm text-zinc-600 dark:text-zinc-400">
+                        <a href="https://www.linkedin.com/in/nandyg03" target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center gap-1.5 transition hover:text-zinc-950 dark:hover:text-white">
+                            <svg class="size-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                            </svg>
+                            <span>LinkedIn</span>
+                        </a>
+
+                        
+                        <button type="button" data-copy-text="nandy.g0306@gmail.com"
+                            class="inline-flex cursor-pointer items-center gap-1.5 transition hover:text-zinc-950 dark:hover:text-white">
+                            <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="9" y="9" width="13" height="13" rx="2" />
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                            </svg>
+                            <span>nandy.g0306@gmail.com</span>
+                        </button>
+                    </div>
+                </div>
+
+                
+                <div class="lg:col-span-5">
+                    <div
+                        class="overflow-hidden rounded-2xl border border-zinc-200 bg-zinc-950 shadow-xl shadow-zinc-950/10 dark:border-white/10 dark:bg-[#0f131c] dark:shadow-black/40">
+                        <div class="flex items-center justify-between border-b border-white/10 bg-white/5 px-4 py-3">
+                            <div class="flex items-center gap-1.5" aria-hidden="true">
+                                <span class="size-2.5 rounded-full bg-rose-500/80"></span>
+                                <span class="size-2.5 rounded-full bg-amber-400/80"></span>
+                                <span class="size-2.5 rounded-full bg-emerald-400/80"></span>
+                            </div>
+                            <span class="font-mono text-[11px] text-zinc-400">app/Profile/Developer.php</span>
+                            <span class="font-mono text-[10px] text-emerald-400">PHP 8.x</span>
+                        </div>
+                        <pre
+                            class="overflow-hidden whitespace-pre-wrap break-words p-5 font-mono text-[11.5px] leading-relaxed text-zinc-200 sm:text-[12.5px]"><code><span class="text-rose-400">return</span> [
+    <span class="text-emerald-300">'name'</span>       =&gt; <span class="text-amber-200">'Nandhakumar Ganapathy'</span>,
+    <span class="text-emerald-300">'role'</span>       =&gt; <span class="text-amber-200">'Laravel Developer'</span>,
+    <span class="text-emerald-300">'experience'</span> =&gt; <span class="text-amber-200">'3+ years'</span>,
+    <span class="text-emerald-300">'location'</span>   =&gt; <span class="text-amber-200">'Salem, Tamil Nadu'</span>,
+    <span class="text-emerald-300">'backend'</span>    =&gt; [
+        <span class="text-amber-200">'Laravel v8–13'</span>, <span class="text-amber-200">'PHP'</span>, <span class="text-amber-200">'MySQL'</span>,
+    ],
+    <span class="text-emerald-300">'frontend'</span>   =&gt; [
+        <span class="text-amber-200">'React.js'</span>, <span class="text-amber-200">'Tailwind'</span>, <span class="text-amber-200">'Flutter'</span>,
+    ],
+    <span class="text-emerald-300">'cloud'</span>      =&gt; [<span class="text-amber-200">'AWS SES'</span>, <span class="text-amber-200">'AWS SNS'</span>],
+    <span class="text-emerald-300">'focus'</span>      =&gt; [
+        <span class="text-amber-200">'RESTful APIs'</span>,
+        <span class="text-amber-200">'HRMS &amp; FinTech Workflows'</span>,
+        <span class="text-amber-200">'AI-Integrated Apps'</span>,
+    ],
+];</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="relative border-t border-zinc-200/80 bg-white/50 dark:border-white/10 dark:bg-white/[0.02]">
+                <div
+                    class="mx-auto grid max-w-6xl grid-cols-2 divide-x divide-y divide-zinc-200/80 sm:grid-cols-4 sm:divide-y-0 dark:divide-white/10">
+                                            <div class="flex flex-col gap-1 px-5 py-6 sm:px-8">
+                            <span
+                                class="font-mono text-2xl font-bold tracking-tight text-zinc-950 dark:text-white">3+ Yrs</span>
+                            <span
+                                class="text-xs font-semibold tracking-wider text-rose-600 uppercase dark:text-rose-400">Experience</span>
+                            <span class="text-xs text-zinc-500 dark:text-zinc-400">Since May 2023 (incl. internship)</span>
+                        </div>
+                                            <div class="flex flex-col gap-1 px-5 py-6 sm:px-8">
+                            <span
+                                class="font-mono text-2xl font-bold tracking-tight text-zinc-950 dark:text-white">v8 – v13</span>
+                            <span
+                                class="text-xs font-semibold tracking-wider text-rose-600 uppercase dark:text-rose-400">Laravel Stack</span>
+                            <span class="text-xs text-zinc-500 dark:text-zinc-400">Legacy migration to modern apps</span>
+                        </div>
+                                            <div class="flex flex-col gap-1 px-5 py-6 sm:px-8">
+                            <span
+                                class="font-mono text-2xl font-bold tracking-tight text-zinc-950 dark:text-white">5</span>
+                            <span
+                                class="text-xs font-semibold tracking-wider text-rose-600 uppercase dark:text-rose-400">Key Systems</span>
+                            <span class="text-xs text-zinc-500 dark:text-zinc-400">HRMS, FASTag, PAN, SES/SNS &amp; Flutter</span>
+                        </div>
+                                            <div class="flex flex-col gap-1 px-5 py-6 sm:px-8">
+                            <span
+                                class="font-mono text-2xl font-bold tracking-tight text-zinc-950 dark:text-white">2</span>
+                            <span
+                                class="text-xs font-semibold tracking-wider text-rose-600 uppercase dark:text-rose-400">Languages</span>
+                            <span class="text-xs text-zinc-500 dark:text-zinc-400">Tamil &amp; English</span>
+                        </div>
+                                    </div>
+            </div>
+        </section>
+
+        
+        <section id="about" class="mx-auto max-w-6xl px-5 py-20 sm:px-8">
+            <div class="reveal grid gap-12 lg:grid-cols-12">
+                <div class="flex flex-col gap-3 lg:col-span-4">
+                    <span
+                        class="font-mono text-xs font-semibold tracking-[0.2em] text-rose-600 uppercase dark:text-rose-400">01
+                        / About</span>
+                    <h2 class="text-3xl font-bold tracking-tight text-zinc-950 dark:text-white">
+                        Pragmatic backend engineering meets modern UI.
+                    </h2>
+                </div>
+                <div class="flex flex-col gap-8 lg:col-span-8">
+                    <p class="text-base leading-relaxed text-zinc-600 sm:text-lg dark:text-zinc-300">
+                        Laravel Developer with 3+ years of experience developing scalable web applications using Laravel, PHP, MySQL, JavaScript, and React.js. Experienced in designing RESTful APIs, optimizing databases, integrating AWS SES &amp; SNS email services, and building modern web applications. Hands-on experience with AI-powered development tools including ChatGPT, Claude, DeepSeek, GitHub Copilot, and Antigravity AI for code generation, debugging, documentation, and productivity enhancement. Worked on HRMS, PAN Services, FASTag, AI-integrated applications, and cloud-based email notification systems.
+                    </p>
+                    <div class="grid gap-4 sm:grid-cols-3">
+                                                    <div
+                                class="flex flex-col gap-3 rounded-2xl border border-zinc-200 bg-white p-5 transition hover:border-zinc-300 dark:border-white/10 dark:bg-white/[0.03] dark:hover:border-white/20">
+                                <div
+                                    class="flex size-10 items-center justify-center rounded-xl bg-rose-500/10 text-rose-600 dark:text-rose-400">
+                                                                            <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                            aria-hidden="true">
+                                            <path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16" />
+                                        </svg>
+                                                                    </div>
+                                <h3 class="text-sm font-semibold text-zinc-950 dark:text-white">Backend &amp; API Engineering
+                                </h3>
+                                <p class="text-xs leading-relaxed text-zinc-600 dark:text-zinc-400">
+                                    Clean Laravel MVC architecture, secure RESTful APIs, RBAC, audit logging, and tuned MySQL schemas built for scale.</p>
+                            </div>
+                                                    <div
+                                class="flex flex-col gap-3 rounded-2xl border border-zinc-200 bg-white p-5 transition hover:border-zinc-300 dark:border-white/10 dark:bg-white/[0.03] dark:hover:border-white/20">
+                                <div
+                                    class="flex size-10 items-center justify-center rounded-xl bg-rose-500/10 text-rose-600 dark:text-rose-400">
+                                                                            <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                            aria-hidden="true">
+                                            <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+                                        </svg>
+                                                                    </div>
+                                <h3 class="text-sm font-semibold text-zinc-950 dark:text-white">Cloud Messaging &amp; Reliability
+                                </h3>
+                                <p class="text-xs leading-relaxed text-zinc-600 dark:text-zinc-400">
+                                    Production AWS SES &amp; SNS pipelines handling transactional mail, webhook event tracking, suppression lists, and deliverability.</p>
+                            </div>
+                                                    <div
+                                class="flex flex-col gap-3 rounded-2xl border border-zinc-200 bg-white p-5 transition hover:border-zinc-300 dark:border-white/10 dark:bg-white/[0.03] dark:hover:border-white/20">
+                                <div
+                                    class="flex size-10 items-center justify-center rounded-xl bg-rose-500/10 text-rose-600 dark:text-rose-400">
+                                                                            <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                            aria-hidden="true">
+                                            <path
+                                                d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8" />
+                                        </svg>
+                                                                    </div>
+                                <h3 class="text-sm font-semibold text-zinc-950 dark:text-white">Modern &amp; AI-Assisted Delivery
+                                </h3>
+                                <p class="text-xs leading-relaxed text-zinc-600 dark:text-zinc-400">
+                                    React.js, Tailwind CSS, Flutter, and Python/Streamlit integrations accelerated by modern AI coding workflows.</p>
+                            </div>
+                                            </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="skills"
+            class="border-y border-zinc-200/80 bg-white/40 py-20 dark:border-white/10 dark:bg-white/[0.015]">
+            <div class="mx-auto flex max-w-6xl flex-col gap-10 px-5 sm:px-8">
+                <div class="reveal flex flex-col justify-between gap-6 md:flex-row md:items-end">
+                    <div class="flex flex-col gap-2">
+                        <span
+                            class="font-mono text-xs font-semibold tracking-[0.2em] text-rose-600 uppercase dark:text-rose-400">02
+                            / Technical Skills</span>
+                        <h2 class="text-3xl font-bold tracking-tight text-zinc-950 dark:text-white">Stack &amp; Tooling
+                        </h2>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2" role="group" aria-label="Filter skills by category">
+                                                    <button type="button" data-filter-group="skills"
+                                data-skill-filter="all"
+                                aria-pressed="true"
+                                class="cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-medium transition border-zinc-900 bg-zinc-900 text-white dark:border-white dark:bg-white dark:text-zinc-950">
+                                All
+                            </button>
+                                                    <button type="button" data-filter-group="skills"
+                                data-skill-filter="backend"
+                                aria-pressed="false"
+                                class="cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-medium transition border-zinc-200 bg-white/70 text-zinc-600 hover:border-zinc-400 dark:border-white/10 dark:bg-white/5 dark:text-zinc-300 dark:hover:border-white/25">
+                                Backend &amp; DB
+                            </button>
+                                                    <button type="button" data-filter-group="skills"
+                                data-skill-filter="frontend"
+                                aria-pressed="false"
+                                class="cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-medium transition border-zinc-200 bg-white/70 text-zinc-600 hover:border-zinc-400 dark:border-white/10 dark:bg-white/5 dark:text-zinc-300 dark:hover:border-white/25">
+                                Frontend &amp; Mobile
+                            </button>
+                                                    <button type="button" data-filter-group="skills"
+                                data-skill-filter="cloud"
+                                aria-pressed="false"
+                                class="cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-medium transition border-zinc-200 bg-white/70 text-zinc-600 hover:border-zinc-400 dark:border-white/10 dark:bg-white/5 dark:text-zinc-300 dark:hover:border-white/25">
+                                Cloud &amp; Tools
+                            </button>
+                                                    <button type="button" data-filter-group="skills"
+                                data-skill-filter="ai"
+                                aria-pressed="false"
+                                class="cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-medium transition border-zinc-200 bg-white/70 text-zinc-600 hover:border-zinc-400 dark:border-white/10 dark:bg-white/5 dark:text-zinc-300 dark:hover:border-white/25">
+                                AI Tools
+                            </button>
+                                            </div>
+                </div>
+
+                <div class="reveal grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                                            <article data-skill-category="backend"
+                            class="flex flex-col gap-4 rounded-2xl border border-zinc-200 bg-white p-6 transition hover:-translate-y-0.5 hover:border-zinc-300 hover:shadow-md dark:border-white/10 dark:bg-[#0f131c] dark:hover:border-white/20 dark:hover:shadow-none">
+                            <div class="flex flex-col gap-1">
+                                <h3 class="text-base font-semibold text-zinc-950 dark:text-white">
+                                    Backend &amp; Frameworks</h3>
+                                <p class="text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
+                                    Server-side engineering, API design, and application architecture.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        PHP
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        Laravel (v8–12)
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        RESTful APIs
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        Python
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        C (Basic)
+                                    </span>
+                                                            </div>
+                        </article>
+                                            <article data-skill-category="backend"
+                            class="flex flex-col gap-4 rounded-2xl border border-zinc-200 bg-white p-6 transition hover:-translate-y-0.5 hover:border-zinc-300 hover:shadow-md dark:border-white/10 dark:bg-[#0f131c] dark:hover:border-white/20 dark:hover:shadow-none">
+                            <div class="flex flex-col gap-1">
+                                <h3 class="text-base font-semibold text-zinc-950 dark:text-white">
+                                    Database</h3>
+                                <p class="text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
+                                    Relational modeling and performance tuning for high-volume workflows.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        MySQL
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        Database Design
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        Query Optimization
+                                    </span>
+                                                            </div>
+                        </article>
+                                            <article data-skill-category="frontend"
+                            class="flex flex-col gap-4 rounded-2xl border border-zinc-200 bg-white p-6 transition hover:-translate-y-0.5 hover:border-zinc-300 hover:shadow-md dark:border-white/10 dark:bg-[#0f131c] dark:hover:border-white/20 dark:hover:shadow-none">
+                            <div class="flex flex-col gap-1">
+                                <h3 class="text-base font-semibold text-zinc-950 dark:text-white">
+                                    Frontend &amp; Mobile</h3>
+                                <p class="text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
+                                    Responsive web interfaces and cross-platform mobile apps.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        HTML
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        CSS
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        JavaScript
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        React.js
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        Tailwind CSS
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        Flutter
+                                    </span>
+                                                            </div>
+                        </article>
+                                            <article data-skill-category="cloud"
+                            class="flex flex-col gap-4 rounded-2xl border border-zinc-200 bg-white p-6 transition hover:-translate-y-0.5 hover:border-zinc-300 hover:shadow-md dark:border-white/10 dark:bg-[#0f131c] dark:hover:border-white/20 dark:hover:shadow-none">
+                            <div class="flex flex-col gap-1">
+                                <h3 class="text-base font-semibold text-zinc-950 dark:text-white">
+                                    Cloud &amp; Messaging</h3>
+                                <p class="text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
+                                    Transactional email delivery, webhooks, and event observability.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        AWS SES
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        AWS SNS
+                                    </span>
+                                                            </div>
+                        </article>
+                                            <article data-skill-category="cloud"
+                            class="flex flex-col gap-4 rounded-2xl border border-zinc-200 bg-white p-6 transition hover:-translate-y-0.5 hover:border-zinc-300 hover:shadow-md dark:border-white/10 dark:bg-[#0f131c] dark:hover:border-white/20 dark:hover:shadow-none">
+                            <div class="flex flex-col gap-1">
+                                <h3 class="text-base font-semibold text-zinc-950 dark:text-white">
+                                    Tools &amp; Environment</h3>
+                                <p class="text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
+                                    API verification, version control, and daily development environment.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        Postman
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        Git
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        GitHub
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        Linux (Ubuntu)
+                                    </span>
+                                                            </div>
+                        </article>
+                                            <article data-skill-category="ai"
+                            class="flex flex-col gap-4 rounded-2xl border border-zinc-200 bg-white p-6 transition hover:-translate-y-0.5 hover:border-zinc-300 hover:shadow-md dark:border-white/10 dark:bg-[#0f131c] dark:hover:border-white/20 dark:hover:shadow-none">
+                            <div class="flex flex-col gap-1">
+                                <h3 class="text-base font-semibold text-zinc-950 dark:text-white">
+                                    AI Development Tools</h3>
+                                <p class="text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
+                                    Leveraged for code generation, debugging, docs, and faster delivery.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        ChatGPT
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        GitHub Copilot
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        Claude
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        DeepSeek
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        Antigravity AI
+                                    </span>
+                                                                    <span
+                                        class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                        Codex
+                                    </span>
+                                                            </div>
+                        </article>
+                                    </div>
+            </div>
+        </section>
+
+        
+        <section id="experience" class="mx-auto max-w-6xl px-5 py-20 sm:px-8">
+            <div class="reveal flex flex-col gap-10">
+                <div class="flex flex-col gap-2">
+                    <span
+                        class="font-mono text-xs font-semibold tracking-[0.2em] text-rose-600 uppercase dark:text-rose-400">03
+                        / Experience</span>
+                    <h2 class="text-3xl font-bold tracking-tight text-zinc-950 dark:text-white">Work History</h2>
+                </div>
+
+                <div
+                    class="relative flex flex-col gap-8 before:absolute before:top-2 before:bottom-2 before:left-[11px] before:w-px before:bg-zinc-200 dark:before:bg-white/10">
+                                            <article class="relative pl-10">
+                            <span
+                                class="absolute top-2 left-0 flex size-6 items-center justify-center rounded-full border-4 border-[#f7f6f2] bg-emerald-500 dark:border-[#090b10]"
+                                aria-hidden="true"></span>
+
+                            <div
+                                class="flex flex-col gap-5 rounded-2xl border border-zinc-200 bg-white p-6 sm:p-7 dark:border-white/10 dark:bg-[#0f131c]">
+                                <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-start">
+                                    <div class="flex flex-col gap-1">
+                                        <div class="flex flex-wrap items-center gap-2">
+                                            <h3 class="text-lg font-bold text-zinc-950 dark:text-white">
+                                                Developer</h3>
+                                            <span
+                                                class="rounded-full px-2.5 py-0.5 text-[11px] font-medium bg-emerald-500/10 text-emerald-700 dark:text-emerald-300">
+                                                Full-time
+                                            </span>
+                                        </div>
+                                        <p class="text-sm font-medium text-zinc-700 dark:text-zinc-300">
+                                            Fairlands Technology Services Private Limited &middot; <span
+                                                class="text-zinc-500 dark:text-zinc-400">Salem</span>
+                                        </p>
+                                    </div>
+                                    <span
+                                        class="shrink-0 font-mono text-xs font-medium text-zinc-500 dark:text-zinc-400">
+                                        Aug 2023 – Present
+                                    </span>
+                                </div>
+
+                                <ul id="exp-list-0"
+                                    class="flex flex-col gap-2.5 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+                                                                                                                    <li                                             class="flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Developed and maintained Laravel-based web applications with responsive user interfaces using Tailwind CSS.</span>
+                                        </li>
+                                                                                                                    <li                                             class="flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Designed and implemented RESTful APIs for seamless front-end and back-end integration.</span>
+                                        </li>
+                                                                                                                    <li                                             class="flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Optimized MySQL database structures and queries to improve application performance and scalability.</span>
+                                        </li>
+                                                                                                                    <li                                             class="flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Migrated legacy systems to Laravel, reducing technical debt and improving maintainability.</span>
+                                        </li>
+                                                                                                                    <li                                             class="flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Integrated Python and Streamlit with Laravel to build real-time, AI-powered dashboards and applications.</span>
+                                        </li>
+                                                                                                                    <li                                             class="flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Developed HRMS modules including Employee Management, Leave Management, Attendance, Payroll, and Role-Based Access Control.</span>
+                                        </li>
+                                                                                                                    <li  data-exp-extra                                             class="hidden flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Developed and deployed PAN Service Management and FASTag applications with secure APIs and optimized backend workflows.</span>
+                                        </li>
+                                                                                                                    <li  data-exp-extra                                             class="hidden flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Developed a cross-platform Flutter application integrated with RESTful APIs using reusable UI components and state management.</span>
+                                        </li>
+                                                                                                                    <li  data-exp-extra                                             class="hidden flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Built dynamic frontend modules using JavaScript and React.js, integrating reusable components with Laravel REST APIs.</span>
+                                        </li>
+                                                                                                                    <li  data-exp-extra                                             class="hidden flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Developed an email communication system using AWS Simple Email Service (SES) for transactional and bulk email delivery.</span>
+                                        </li>
+                                                                                                                    <li  data-exp-extra                                             class="hidden flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Integrated AWS Simple Notification Service (SNS) webhooks to process email Delivery, Bounce, Complaint, Open, Click, and Reject events.</span>
+                                        </li>
+                                                                                                                    <li  data-exp-extra                                             class="hidden flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Implemented suppression handling, email event logging, and monitoring to improve email deliverability and system reliability.</span>
+                                        </li>
+                                                                                                                    <li  data-exp-extra                                             class="hidden flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Designed backend workflows and REST APIs for email notification processing and audit logging using Laravel.</span>
+                                        </li>
+                                                                                                                    <li  data-exp-extra                                             class="hidden flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Utilized AI-assisted development tools such as ChatGPT, Claude, DeepSeek, GitHub Copilot, Antigravity AI, and Codex to accelerate development, debugging, and documentation.</span>
+                                        </li>
+                                                                    </ul>
+
+                                                                    <div>
+                                        <button type="button" data-exp-toggle
+                                            data-exp-total="14" aria-expanded="false"
+                                            aria-controls="exp-list-0"
+                                            class="cursor-pointer font-mono text-xs font-medium text-rose-600 transition hover:text-rose-500 dark:text-rose-400 dark:hover:text-rose-300">
+                                            Show all 14 responsibilities
+                                        </button>
+                                    </div>
+                                
+                                <div class="flex flex-wrap gap-2 border-t border-zinc-100 pt-4 dark:border-white/10">
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2.5 py-1 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            Laravel
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2.5 py-1 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            MySQL
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2.5 py-1 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            React.js
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2.5 py-1 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            Tailwind CSS
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2.5 py-1 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            AWS SES &amp; SNS
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2.5 py-1 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            Flutter
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2.5 py-1 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            Python / Streamlit
+                                        </span>
+                                                                    </div>
+                            </div>
+                        </article>
+                                            <article class="relative pl-10">
+                            <span
+                                class="absolute top-2 left-0 flex size-6 items-center justify-center rounded-full border-4 border-[#f7f6f2] bg-zinc-400 dark:bg-zinc-600 dark:border-[#090b10]"
+                                aria-hidden="true"></span>
+
+                            <div
+                                class="flex flex-col gap-5 rounded-2xl border border-zinc-200 bg-white p-6 sm:p-7 dark:border-white/10 dark:bg-[#0f131c]">
+                                <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-start">
+                                    <div class="flex flex-col gap-1">
+                                        <div class="flex flex-wrap items-center gap-2">
+                                            <h3 class="text-lg font-bold text-zinc-950 dark:text-white">
+                                                Internship</h3>
+                                            <span
+                                                class="rounded-full px-2.5 py-0.5 text-[11px] font-medium bg-zinc-100 text-zinc-600 dark:bg-white/10 dark:text-zinc-300">
+                                                Internship
+                                            </span>
+                                        </div>
+                                        <p class="text-sm font-medium text-zinc-700 dark:text-zinc-300">
+                                            Fairlands Technology Services Private Limited &middot; <span
+                                                class="text-zinc-500 dark:text-zinc-400">Salem</span>
+                                        </p>
+                                    </div>
+                                    <span
+                                        class="shrink-0 font-mono text-xs font-medium text-zinc-500 dark:text-zinc-400">
+                                        May 2023 – Aug 2023
+                                    </span>
+                                </div>
+
+                                <ul id="exp-list-1"
+                                    class="flex flex-col gap-2.5 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+                                                                                                                    <li                                             class="flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Gained hands-on experience with Laravel 8, focusing on MVC architecture development.</span>
+                                        </li>
+                                                                                                                    <li                                             class="flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Learned and implemented Tailwind CSS for building responsive user interfaces.</span>
+                                        </li>
+                                                                                                                    <li                                             class="flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Worked in a LAMP stack environment, understanding full-stack application flow.</span>
+                                        </li>
+                                                                                                                    <li                                             class="flex items-start gap-2.5">
+                                            <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                                aria-hidden="true"></span>
+                                            <span>Collaborated with senior developers to understand real-time development workflows and best practices.</span>
+                                        </li>
+                                                                    </ul>
+
+                                
+                                <div class="flex flex-wrap gap-2 border-t border-zinc-100 pt-4 dark:border-white/10">
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2.5 py-1 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            Laravel 8
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2.5 py-1 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            MVC
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2.5 py-1 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            Tailwind CSS
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2.5 py-1 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            LAMP Stack
+                                        </span>
+                                                                    </div>
+                            </div>
+                        </article>
+                                    </div>
+            </div>
+        </section>
+
+        
+        <section id="projects"
+            class="border-y border-zinc-200/80 bg-white/40 py-20 dark:border-white/10 dark:bg-white/[0.015]">
+            <div class="mx-auto flex max-w-6xl flex-col gap-10 px-5 sm:px-8">
+                <div class="reveal flex flex-col justify-between gap-6 md:flex-row md:items-end">
+                    <div class="flex flex-col gap-2">
+                        <span
+                            class="font-mono text-xs font-semibold tracking-[0.2em] text-rose-600 uppercase dark:text-rose-400">04
+                            / Projects</span>
+                        <h2 class="text-3xl font-bold tracking-tight text-zinc-950 dark:text-white">Selected Systems
+                            &amp; Applications</h2>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2" role="group" aria-label="Filter projects by technology">
+                                                    <button type="button" data-filter-group="projects"
+                                data-project-filter="all"
+                                aria-pressed="true"
+                                class="cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-medium transition border-zinc-900 bg-zinc-900 text-white dark:border-white dark:bg-white dark:text-zinc-950">
+                                All
+                            </button>
+                                                    <button type="button" data-filter-group="projects"
+                                data-project-filter="laravel"
+                                aria-pressed="false"
+                                class="cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-medium transition border-zinc-200 bg-white/70 text-zinc-600 hover:border-zinc-400 dark:border-white/10 dark:bg-white/5 dark:text-zinc-300 dark:hover:border-white/25">
+                                Laravel
+                            </button>
+                                                    <button type="button" data-filter-group="projects"
+                                data-project-filter="react"
+                                aria-pressed="false"
+                                class="cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-medium transition border-zinc-200 bg-white/70 text-zinc-600 hover:border-zinc-400 dark:border-white/10 dark:bg-white/5 dark:text-zinc-300 dark:hover:border-white/25">
+                                React
+                            </button>
+                                                    <button type="button" data-filter-group="projects"
+                                data-project-filter="aws"
+                                aria-pressed="false"
+                                class="cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-medium transition border-zinc-200 bg-white/70 text-zinc-600 hover:border-zinc-400 dark:border-white/10 dark:bg-white/5 dark:text-zinc-300 dark:hover:border-white/25">
+                                AWS
+                            </button>
+                                                    <button type="button" data-filter-group="projects"
+                                data-project-filter="flutter"
+                                aria-pressed="false"
+                                class="cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-medium transition border-zinc-200 bg-white/70 text-zinc-600 hover:border-zinc-400 dark:border-white/10 dark:bg-white/5 dark:text-zinc-300 dark:hover:border-white/25">
+                                Flutter
+                            </button>
+                                                    <button type="button" data-filter-group="projects"
+                                data-project-filter="apis"
+                                aria-pressed="false"
+                                class="cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-medium transition border-zinc-200 bg-white/70 text-zinc-600 hover:border-zinc-400 dark:border-white/10 dark:bg-white/5 dark:text-zinc-300 dark:hover:border-white/25">
+                                APIs
+                            </button>
+                                            </div>
+                </div>
+
+                
+                <div class="reveal grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                                            <article data-project-tags="laravel react apis"
+                            class="group flex flex-col justify-between gap-6 rounded-2xl border border-zinc-200 bg-white p-6 transition hover:-translate-y-1 hover:border-rose-500/40 hover:shadow-lg hover:shadow-zinc-950/5 dark:border-white/10 dark:bg-[#0f131c] dark:hover:border-rose-500/40 dark:hover:shadow-none md:col-span-2 lg:col-span-2">
+                            <div class="flex flex-col gap-4">
+                                <div class="flex items-center justify-between gap-3">
+                                    <span
+                                        class="rounded-full px-2.5 py-1 text-[11px] font-semibold bg-rose-500/10 text-rose-700 dark:text-rose-300">
+                                        Enterprise Web App
+                                    </span>
+                                    <span class="font-mono text-xs text-zinc-400">01</span>
+                                </div>
+
+                                <div class="flex flex-col gap-1.5">
+                                    <h3 class="text-xl font-bold tracking-tight text-zinc-950 dark:text-white">
+                                        HR Management Application
+                                    </h3>
+                                    <p class="font-mono text-xs text-zinc-500 dark:text-zinc-400">
+                                        Laravel + React Full-Stack Platform</p>
+                                </div>
+
+                                <p class="text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+                                    End-to-end HRMS suite covering Employee, Leave, Attendance, and Payroll modules with RBAC, audit logging, and tuned MySQL queries for large-scale records.
+                                </p>
+
+                                                            </div>
+
+                            <div class="flex flex-col gap-4 border-t border-zinc-100 pt-4 dark:border-white/10">
+                                <div class="flex flex-wrap gap-1.5">
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            Laravel
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            React.js
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            MySQL
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            REST APIs
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            RBAC
+                                        </span>
+                                                                    </div>
+
+                                <button type="button" data-open-modal="modal-hrms"
+                                    class="inline-flex w-fit cursor-pointer items-center gap-1.5 text-sm font-semibold text-rose-600 transition group-hover:gap-2.5 hover:text-rose-500 dark:text-rose-400 dark:hover:text-rose-300">
+                                    <span>View Details</span>
+                                    <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path d="M5 12h14M13 5l7 7-7 7" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </article>
+                                            <article data-project-tags="laravel aws apis"
+                            class="group flex flex-col justify-between gap-6 rounded-2xl border border-zinc-200 bg-white p-6 transition hover:-translate-y-1 hover:border-rose-500/40 hover:shadow-lg hover:shadow-zinc-950/5 dark:border-white/10 dark:bg-[#0f131c] dark:hover:border-rose-500/40 dark:hover:shadow-none ">
+                            <div class="flex flex-col gap-4">
+                                <div class="flex items-center justify-between gap-3">
+                                    <span
+                                        class="rounded-full px-2.5 py-1 text-[11px] font-semibold bg-amber-500/10 text-amber-800 dark:text-amber-300">
+                                        Cloud &amp; Backend
+                                    </span>
+                                    <span class="font-mono text-xs text-zinc-400">02</span>
+                                </div>
+
+                                <div class="flex flex-col gap-1.5">
+                                    <h3 class="text-xl font-bold tracking-tight text-zinc-950 dark:text-white">
+                                        AWS SES &amp; SNS Email Notification System
+                                    </h3>
+                                    <p class="font-mono text-xs text-zinc-500 dark:text-zinc-400">
+                                        Event-Driven Cloud Messaging Pipeline</p>
+                                </div>
+
+                                <p class="text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+                                    Transactional and bulk email platform processing Delivery, Bounce, Complaint, Open, Click, and Reject webhooks with suppression handling and analytics.
+                                </p>
+
+                                                                    <div
+                                        class="rounded-xl border border-amber-500/20 bg-amber-500/5 px-3 py-2.5 font-mono text-[10.5px] text-amber-900 dark:text-amber-200">
+                                        App &rarr; AWS SES &rarr; SNS Webhook &rarr; Laravel Logs &amp; Suppression
+                                    </div>
+                                                            </div>
+
+                            <div class="flex flex-col gap-4 border-t border-zinc-100 pt-4 dark:border-white/10">
+                                <div class="flex flex-wrap gap-1.5">
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            Laravel
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            AWS SES
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            AWS SNS
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            Webhooks
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            MySQL
+                                        </span>
+                                                                    </div>
+
+                                <button type="button" data-open-modal="modal-ses-sns"
+                                    class="inline-flex w-fit cursor-pointer items-center gap-1.5 text-sm font-semibold text-rose-600 transition group-hover:gap-2.5 hover:text-rose-500 dark:text-rose-400 dark:hover:text-rose-300">
+                                    <span>View Details</span>
+                                    <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path d="M5 12h14M13 5l7 7-7 7" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </article>
+                                            <article data-project-tags="laravel apis"
+                            class="group flex flex-col justify-between gap-6 rounded-2xl border border-zinc-200 bg-white p-6 transition hover:-translate-y-1 hover:border-rose-500/40 hover:shadow-lg hover:shadow-zinc-950/5 dark:border-white/10 dark:bg-[#0f131c] dark:hover:border-rose-500/40 dark:hover:shadow-none ">
+                            <div class="flex flex-col gap-4">
+                                <div class="flex items-center justify-between gap-3">
+                                    <span
+                                        class="rounded-full px-2.5 py-1 text-[11px] font-semibold bg-sky-500/10 text-sky-800 dark:text-sky-300">
+                                        FinTech API Integration
+                                    </span>
+                                    <span class="font-mono text-xs text-zinc-400">03</span>
+                                </div>
+
+                                <div class="flex flex-col gap-1.5">
+                                    <h3 class="text-xl font-bold tracking-tight text-zinc-950 dark:text-white">
+                                        FASTag Management Applications &amp; APIs
+                                    </h3>
+                                    <p class="font-mono text-xs text-zinc-500 dark:text-zinc-400">
+                                        Vehicle &amp; Real-Time Transaction Processing</p>
+                                </div>
+
+                                <p class="text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+                                    Integrated FASTag service APIs for vehicle onboarding and real-time transaction tracking with secure auth, strict validation, and Postman-verified performance.
+                                </p>
+
+                                                            </div>
+
+                            <div class="flex flex-col gap-4 border-t border-zinc-100 pt-4 dark:border-white/10">
+                                <div class="flex flex-wrap gap-1.5">
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            Laravel
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            REST APIs
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            MySQL
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            Postman
+                                        </span>
+                                                                    </div>
+
+                                <button type="button" data-open-modal="modal-fastag"
+                                    class="inline-flex w-fit cursor-pointer items-center gap-1.5 text-sm font-semibold text-rose-600 transition group-hover:gap-2.5 hover:text-rose-500 dark:text-rose-400 dark:hover:text-rose-300">
+                                    <span>View Details</span>
+                                    <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path d="M5 12h14M13 5l7 7-7 7" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </article>
+                                            <article data-project-tags="laravel apis"
+                            class="group flex flex-col justify-between gap-6 rounded-2xl border border-zinc-200 bg-white p-6 transition hover:-translate-y-1 hover:border-rose-500/40 hover:shadow-lg hover:shadow-zinc-950/5 dark:border-white/10 dark:bg-[#0f131c] dark:hover:border-rose-500/40 dark:hover:shadow-none ">
+                            <div class="flex flex-col gap-4">
+                                <div class="flex items-center justify-between gap-3">
+                                    <span
+                                        class="rounded-full px-2.5 py-1 text-[11px] font-semibold bg-emerald-500/10 text-emerald-800 dark:text-emerald-300">
+                                        Service Workflow Platform
+                                    </span>
+                                    <span class="font-mono text-xs text-zinc-400">04</span>
+                                </div>
+
+                                <div class="flex flex-col gap-1.5">
+                                    <h3 class="text-xl font-bold tracking-tight text-zinc-950 dark:text-white">
+                                        PAN Management Application
+                                    </h3>
+                                    <p class="font-mono text-xs text-zinc-500 dark:text-zinc-400">
+                                        Customer Registration &amp; Document Workflows</p>
+                                </div>
+
+                                <p class="text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+                                    Secure Laravel REST APIs powering PAN application processing, status tracking, customer registration, and document management.
+                                </p>
+
+                                                            </div>
+
+                            <div class="flex flex-col gap-4 border-t border-zinc-100 pt-4 dark:border-white/10">
+                                <div class="flex flex-wrap gap-1.5">
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            Laravel
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            REST APIs
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            MySQL
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            Postman
+                                        </span>
+                                                                    </div>
+
+                                <button type="button" data-open-modal="modal-pan"
+                                    class="inline-flex w-fit cursor-pointer items-center gap-1.5 text-sm font-semibold text-rose-600 transition group-hover:gap-2.5 hover:text-rose-500 dark:text-rose-400 dark:hover:text-rose-300">
+                                    <span>View Details</span>
+                                    <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path d="M5 12h14M13 5l7 7-7 7" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </article>
+                                            <article data-project-tags="flutter apis"
+                            class="group flex flex-col justify-between gap-6 rounded-2xl border border-zinc-200 bg-white p-6 transition hover:-translate-y-1 hover:border-rose-500/40 hover:shadow-lg hover:shadow-zinc-950/5 dark:border-white/10 dark:bg-[#0f131c] dark:hover:border-rose-500/40 dark:hover:shadow-none ">
+                            <div class="flex flex-col gap-4">
+                                <div class="flex items-center justify-between gap-3">
+                                    <span
+                                        class="rounded-full px-2.5 py-1 text-[11px] font-semibold bg-indigo-500/10 text-indigo-800 dark:text-indigo-300">
+                                        Mobile App
+                                    </span>
+                                    <span class="font-mono text-xs text-zinc-400">05</span>
+                                </div>
+
+                                <div class="flex flex-col gap-1.5">
+                                    <h3 class="text-xl font-bold tracking-tight text-zinc-950 dark:text-white">
+                                        Flutter Mobile Application
+                                    </h3>
+                                    <p class="font-mono text-xs text-zinc-500 dark:text-zinc-400">
+                                        Cross-Platform API-Connected App</p>
+                                </div>
+
+                                <p class="text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+                                    Cross-platform mobile application built with reusable Flutter UI components, structured state management, and optimized REST API synchronization.
+                                </p>
+
+                                                            </div>
+
+                            <div class="flex flex-col gap-4 border-t border-zinc-100 pt-4 dark:border-white/10">
+                                <div class="flex flex-wrap gap-1.5">
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            Flutter
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            REST APIs
+                                        </span>
+                                                                            <span
+                                            class="rounded-md bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300">
+                                            State Management
+                                        </span>
+                                                                    </div>
+
+                                <button type="button" data-open-modal="modal-flutter"
+                                    class="inline-flex w-fit cursor-pointer items-center gap-1.5 text-sm font-semibold text-rose-600 transition group-hover:gap-2.5 hover:text-rose-500 dark:text-rose-400 dark:hover:text-rose-300">
+                                    <span>View Details</span>
+                                    <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <path d="M5 12h14M13 5l7 7-7 7" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </article>
+                                    </div>
+            </div>
+        </section>
+
+        
+        <section id="education" class="mx-auto max-w-6xl px-5 py-20 sm:px-8">
+            <div class="reveal grid gap-12 lg:grid-cols-12">
+                <div class="flex flex-col gap-6 lg:col-span-8">
+                    <div class="flex flex-col gap-2">
+                        <span
+                            class="font-mono text-xs font-semibold tracking-[0.2em] text-rose-600 uppercase dark:text-rose-400">05
+                            / Education</span>
+                        <h2 class="text-3xl font-bold tracking-tight text-zinc-950 dark:text-white">Academic Background
+                        </h2>
+                    </div>
+
+                    <div class="flex flex-col gap-4">
+                                                    <div
+                                class="flex flex-col justify-between gap-3 rounded-2xl border border-zinc-200 bg-white p-5 sm:flex-row sm:items-center dark:border-white/10 dark:bg-[#0f131c]">
+                                <div class="flex flex-col gap-1">
+                                    <h3 class="text-base font-semibold text-zinc-950 dark:text-white">
+                                        Bachelor of Engineering (Computer Science and Engineering)</h3>
+                                    <p class="text-sm text-zinc-600 dark:text-zinc-400">Knowledge Institute of Technology,
+                                        Salem</p>
+                                </div>
+                                <div class="flex shrink-0 items-center gap-2 sm:flex-col sm:items-end sm:gap-1">
+                                    <span
+                                        class="rounded-full bg-rose-500/10 px-2.5 py-0.5 font-mono text-xs font-semibold text-rose-700 dark:text-rose-300">CGPA: 7.95</span>
+                                    <span
+                                        class="font-mono text-xs text-zinc-500 dark:text-zinc-400">2023</span>
+                                </div>
+                            </div>
+                                                    <div
+                                class="flex flex-col justify-between gap-3 rounded-2xl border border-zinc-200 bg-white p-5 sm:flex-row sm:items-center dark:border-white/10 dark:bg-[#0f131c]">
+                                <div class="flex flex-col gap-1">
+                                    <h3 class="text-base font-semibold text-zinc-950 dark:text-white">
+                                        12th Grade (Higher Secondary)</h3>
+                                    <p class="text-sm text-zinc-600 dark:text-zinc-400">Mahendra Matriculation Higher Secondary School,
+                                        Namakkal</p>
+                                </div>
+                                <div class="flex shrink-0 items-center gap-2 sm:flex-col sm:items-end sm:gap-1">
+                                    <span
+                                        class="rounded-full bg-rose-500/10 px-2.5 py-0.5 font-mono text-xs font-semibold text-rose-700 dark:text-rose-300">68%</span>
+                                    <span
+                                        class="font-mono text-xs text-zinc-500 dark:text-zinc-400">2019</span>
+                                </div>
+                            </div>
+                                                    <div
+                                class="flex flex-col justify-between gap-3 rounded-2xl border border-zinc-200 bg-white p-5 sm:flex-row sm:items-center dark:border-white/10 dark:bg-[#0f131c]">
+                                <div class="flex flex-col gap-1">
+                                    <h3 class="text-base font-semibold text-zinc-950 dark:text-white">
+                                        10th Grade (SSLC)</h3>
+                                    <p class="text-sm text-zinc-600 dark:text-zinc-400">Govt. Boys Higher Secondary School,
+                                        Namakkal</p>
+                                </div>
+                                <div class="flex shrink-0 items-center gap-2 sm:flex-col sm:items-end sm:gap-1">
+                                    <span
+                                        class="rounded-full bg-rose-500/10 px-2.5 py-0.5 font-mono text-xs font-semibold text-rose-700 dark:text-rose-300">86%</span>
+                                    <span
+                                        class="font-mono text-xs text-zinc-500 dark:text-zinc-400">2017</span>
+                                </div>
+                            </div>
+                                            </div>
+                </div>
+
+                <div class="flex flex-col gap-6 lg:col-span-4">
+                    <div class="flex flex-col gap-2">
+                        <span
+                            class="font-mono text-xs font-semibold tracking-[0.2em] text-rose-600 uppercase dark:text-rose-400">Languages</span>
+                        <h2 class="text-3xl font-bold tracking-tight text-zinc-950 dark:text-white">Communication</h2>
+                    </div>
+
+                    <div class="flex flex-col gap-3">
+                                                    <div
+                                class="flex items-center justify-between rounded-2xl border border-zinc-200 bg-white p-5 dark:border-white/10 dark:bg-[#0f131c]">
+                                <span
+                                    class="text-base font-semibold text-zinc-950 dark:text-white">Tamil</span>
+                                <span
+                                    class="font-mono text-xs text-zinc-500 dark:text-zinc-400">Native</span>
+                            </div>
+                                                    <div
+                                class="flex items-center justify-between rounded-2xl border border-zinc-200 bg-white p-5 dark:border-white/10 dark:bg-[#0f131c]">
+                                <span
+                                    class="text-base font-semibold text-zinc-950 dark:text-white">English</span>
+                                <span
+                                    class="font-mono text-xs text-zinc-500 dark:text-zinc-400">Professional</span>
+                            </div>
+                                            </div>
+
+                    <div
+                        class="rounded-2xl border border-zinc-200 bg-white p-5 dark:border-white/10 dark:bg-[#0f131c]">
+                        <p
+                            class="font-mono text-[11px] font-semibold tracking-wider text-zinc-500 uppercase dark:text-zinc-400">
+                            Location</p>
+                        <p class="mt-1.5 text-sm font-medium text-zinc-900 dark:text-zinc-100">
+                            Salem, Tamil Nadu - 636501</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="contact"
+            class="border-t border-zinc-200/80 bg-white/40 py-20 dark:border-white/10 dark:bg-white/[0.015]">
+            <div class="mx-auto grid max-w-6xl gap-12 px-5 sm:px-8 lg:grid-cols-12">
+                <div class="reveal flex flex-col gap-6 lg:col-span-5">
+                    <div class="flex flex-col gap-2">
+                        <span
+                            class="font-mono text-xs font-semibold tracking-[0.2em] text-rose-600 uppercase dark:text-rose-400">06
+                            / Contact</span>
+                        <h2 class="text-3xl font-bold tracking-tight text-zinc-950 dark:text-white">Let's build
+                            something reliable.</h2>
+                        <p class="text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+                            Looking for a Laravel Developer for backend APIs, HRMS/FinTech workflows, AWS SES &amp; SNS
+                            pipelines, or full-stack web apps? Reach out directly.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-col gap-3">
+                        <div
+                            class="flex items-center justify-between gap-3 rounded-xl border border-zinc-200 bg-white p-4 dark:border-white/10 dark:bg-[#0f131c]">
+                            <div class="min-w-0">
+                                <p class="font-mono text-[11px] text-zinc-500 uppercase dark:text-zinc-400">Email</p>
+                                <a href="mailto:nandy.g0306@gmail.com"
+                                    class="block truncate text-sm font-semibold text-zinc-950 hover:text-rose-600 dark:text-white dark:hover:text-rose-400">
+                                    nandy.g0306@gmail.com
+                                </a>
+                            </div>
+                            <button type="button" data-copy-text="nandy.g0306@gmail.com"
+                                class="shrink-0 cursor-pointer rounded-lg border border-zinc-200 px-2.5 py-1.5 font-mono text-xs font-medium text-zinc-700 transition hover:bg-zinc-100 dark:border-white/10 dark:text-zinc-300 dark:hover:bg-white/10">
+                                Copy
+                            </button>
+                        </div>
+
+                        <div
+                            class="flex items-center justify-between gap-3 rounded-xl border border-zinc-200 bg-white p-4 dark:border-white/10 dark:bg-[#0f131c]">
+                            <div>
+                                <p class="font-mono text-[11px] text-zinc-500 uppercase dark:text-zinc-400">Phone</p>
+                                <a href="tel:+916379733386"
+                                    class="text-sm font-semibold text-zinc-950 hover:text-rose-600 dark:text-white dark:hover:text-rose-400">
+                                    +91 6379733386
+                                </a>
+                            </div>
+                            <button type="button" data-copy-text="+91 6379733386"
+                                class="shrink-0 cursor-pointer rounded-lg border border-zinc-200 px-2.5 py-1.5 font-mono text-xs font-medium text-zinc-700 transition hover:bg-zinc-100 dark:border-white/10 dark:text-zinc-300 dark:hover:bg-white/10">
+                                Copy
+                            </button>
+                        </div>
+
+                        <a href="https://www.linkedin.com/in/nandyg03" target="_blank" rel="noopener noreferrer"
+                            class="flex items-center justify-between gap-3 rounded-xl border border-zinc-200 bg-white p-4 transition hover:border-rose-500/40 dark:border-white/10 dark:bg-[#0f131c] dark:hover:border-rose-500/40">
+                            <div class="min-w-0">
+                                <p class="font-mono text-[11px] text-zinc-500 uppercase dark:text-zinc-400">LinkedIn
+                                </p>
+                                <p class="truncate text-sm font-semibold text-zinc-950 dark:text-white">
+                                    linkedin.com/in/nandyg03</p>
+                            </div>
+                            <svg class="size-4 shrink-0 text-zinc-400" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" aria-hidden="true">
+                                <path d="M7 17 17 7M7 7h10v10" />
+                            </svg>
+                        </a>
+
+                                            </div>
+                </div>
+
+                <div class="reveal lg:col-span-7">
+                    <form data-mailto-form data-recipient="nandy.g0306@gmail.com"
+                        class="flex flex-col gap-5 rounded-2xl border border-zinc-200 bg-white p-6 sm:p-8 dark:border-white/10 dark:bg-[#0f131c]">
+                        <div class="flex flex-col gap-1">
+                            <h3 class="text-lg font-bold text-zinc-950 dark:text-white">Send a Quick Message</h3>
+                            <p class="text-xs text-zinc-500 dark:text-zinc-400">Opens your default email client
+                                pre-addressed to nandy.g0306@gmail.com.</p>
+                        </div>
+
+                        <div class="grid gap-4 sm:grid-cols-2">
+                            <label class="flex flex-col gap-1.5 text-xs font-medium text-zinc-700 dark:text-zinc-300">
+                                Your Name
+                                <input type="text" name="sender_name" required placeholder="Priya Sharma"
+                                    class="rounded-xl border border-zinc-300 bg-zinc-50 px-3.5 py-2.5 text-sm text-zinc-950 placeholder:text-zinc-400 focus:border-rose-500 focus:outline-none dark:border-white/10 dark:bg-white/5 dark:text-white dark:placeholder:text-zinc-500">
+                            </label>
+                            <label class="flex flex-col gap-1.5 text-xs font-medium text-zinc-700 dark:text-zinc-300">
+                                Your Email
+                                <input type="email" name="sender_email" required placeholder="you@company.com"
+                                    class="rounded-xl border border-zinc-300 bg-zinc-50 px-3.5 py-2.5 text-sm text-zinc-950 placeholder:text-zinc-400 focus:border-rose-500 focus:outline-none dark:border-white/10 dark:bg-white/5 dark:text-white dark:placeholder:text-zinc-500">
+                            </label>
+                        </div>
+
+                        <label class="flex flex-col gap-1.5 text-xs font-medium text-zinc-700 dark:text-zinc-300">
+                            Subject
+                            <input type="text" name="subject" placeholder="Laravel Developer Opportunity"
+                                class="rounded-xl border border-zinc-300 bg-zinc-50 px-3.5 py-2.5 text-sm text-zinc-950 placeholder:text-zinc-400 focus:border-rose-500 focus:outline-none dark:border-white/10 dark:bg-white/5 dark:text-white dark:placeholder:text-zinc-500">
+                        </label>
+
+                        <label class="flex flex-col gap-1.5 text-xs font-medium text-zinc-700 dark:text-zinc-300">
+                            Message
+                            <textarea name="message" rows="4" required placeholder="Hi Nandhakumar, I'd like to discuss a Laravel role..."
+                                class="resize-y rounded-xl border border-zinc-300 bg-zinc-50 px-3.5 py-2.5 text-sm text-zinc-950 placeholder:text-zinc-400 focus:border-rose-500 focus:outline-none dark:border-white/10 dark:bg-white/5 dark:text-white dark:placeholder:text-zinc-500"></textarea>
+                        </label>
+
+                        <div class="flex flex-wrap items-center justify-between gap-3">
+                            <button type="submit"
+                                class="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-zinc-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-zinc-800 dark:bg-rose-500 dark:hover:bg-rose-400">
+                                <span>Open Email Draft</span>
+                                <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                    aria-hidden="true">
+                                    <path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z" />
+                                </svg>
+                            </button>
+                            <span class="font-mono text-[11px] text-zinc-400">Works offline &amp; on static
+                                hosts</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+    <footer class="border-t border-zinc-200/80 py-8 dark:border-white/10">
+        <div
+            class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 text-xs text-zinc-500 sm:flex-row sm:px-8 dark:text-zinc-400">
+            <p>&copy; 2026 Nandhakumar Ganapathy. Built with Laravel &amp; Tailwind CSS.</p>
+            <div class="flex items-center gap-5">
+                <a href="https://www.linkedin.com/in/nandyg03" target="_blank" rel="noopener noreferrer"
+                    class="hover:text-zinc-900 dark:hover:text-white">LinkedIn</a>
+                                <a href="mailto:nandy.g0306@gmail.com" class="hover:text-zinc-900 dark:hover:text-white">Email</a>
+                <a href="#top" class="hover:text-zinc-900 dark:hover:text-white">Back to top &uarr;</a>
+            </div>
+        </div>
+    </footer>
+
+    
+            <dialog id="modal-hrms" class="project-modal"
+            aria-labelledby="modal-title-hrms">
+            <div
+                class="modal-panel flex max-h-[calc(100dvh-2.5rem)] flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-2xl dark:border-white/15 dark:bg-[#0f131c]">
+                <div
+                    class="flex items-start justify-between gap-4 border-b border-zinc-200 px-6 py-5 dark:border-white/10">
+                    <div class="flex flex-col gap-1">
+                        <span
+                            class="font-mono text-[11px] font-semibold tracking-wider text-rose-600 uppercase dark:text-rose-400">
+                            01 &middot; Enterprise Web App
+                        </span>
+                        <h3 id="modal-title-hrms"
+                            class="text-xl font-bold text-zinc-950 dark:text-white">
+                            HR Management Application
+                        </h3>
+                        <p class="font-mono text-xs text-zinc-500 dark:text-zinc-400">Laravel + React Full-Stack Platform</p>
+                    </div>
+                    <button type="button" data-close-modal aria-label="Close project details"
+                        class="inline-flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-zinc-200 text-zinc-500 transition hover:bg-zinc-100 hover:text-zinc-900 dark:border-white/10 dark:text-zinc-400 dark:hover:bg-white/10 dark:hover:text-white">
+                        <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <path d="M6 6l12 12M18 6l-12 12" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="flex flex-col gap-6 overflow-y-auto px-6 py-6">
+                    <p class="text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+                        End-to-end HRMS suite covering Employee, Leave, Attendance, and Payroll modules with RBAC, audit logging, and tuned MySQL queries for large-scale records.
+                    </p>
+
+                    
+                    <div class="flex flex-col gap-3">
+                        <h4
+                            class="font-mono text-xs font-semibold tracking-wider text-zinc-500 uppercase dark:text-zinc-400">
+                            Key Contributions</h4>
+                        <ul class="flex flex-col gap-2.5 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Developed modules for Employee Management, Leave Management, Attendance Management, and Payroll.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Built RESTful APIs using Laravel for secure backend processing.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Developed responsive React.js user interfaces and integrated them with backend services.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Implemented CRUD operations, validation, role-based access control, and audit logging.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Optimized database queries and API performance for large-scale employee records.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Participated in system design, testing, deployment, and maintenance activities.</span>
+                                </li>
+                                                    </ul>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2">
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                Laravel
+                            </span>
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                React.js
+                            </span>
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                MySQL
+                            </span>
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                REST APIs
+                            </span>
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                RBAC
+                            </span>
+                                            </div>
+                </div>
+            </div>
+        </dialog>
+            <dialog id="modal-ses-sns" class="project-modal"
+            aria-labelledby="modal-title-ses-sns">
+            <div
+                class="modal-panel flex max-h-[calc(100dvh-2.5rem)] flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-2xl dark:border-white/15 dark:bg-[#0f131c]">
+                <div
+                    class="flex items-start justify-between gap-4 border-b border-zinc-200 px-6 py-5 dark:border-white/10">
+                    <div class="flex flex-col gap-1">
+                        <span
+                            class="font-mono text-[11px] font-semibold tracking-wider text-rose-600 uppercase dark:text-rose-400">
+                            02 &middot; Cloud &amp; Backend
+                        </span>
+                        <h3 id="modal-title-ses-sns"
+                            class="text-xl font-bold text-zinc-950 dark:text-white">
+                            AWS SES &amp; SNS Email Notification System
+                        </h3>
+                        <p class="font-mono text-xs text-zinc-500 dark:text-zinc-400">Event-Driven Cloud Messaging Pipeline</p>
+                    </div>
+                    <button type="button" data-close-modal aria-label="Close project details"
+                        class="inline-flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-zinc-200 text-zinc-500 transition hover:bg-zinc-100 hover:text-zinc-900 dark:border-white/10 dark:text-zinc-400 dark:hover:bg-white/10 dark:hover:text-white">
+                        <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <path d="M6 6l12 12M18 6l-12 12" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="flex flex-col gap-6 overflow-y-auto px-6 py-6">
+                    <p class="text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+                        Transactional and bulk email platform processing Delivery, Bounce, Complaint, Open, Click, and Reject webhooks with suppression handling and analytics.
+                    </p>
+
+                                            <div class="flex flex-col gap-2 rounded-xl border border-amber-500/20 bg-amber-500/5 p-4">
+                            <p
+                                class="font-mono text-[11px] font-semibold tracking-wider text-amber-800 uppercase dark:text-amber-300">
+                                Webhook Event Pipeline</p>
+                            <svg viewBox="0 0 640 84" class="h-auto w-full" role="img"
+                                aria-label="Flow from Laravel App to AWS SES to AWS SNS Webhooks to Laravel Event Logger and Suppression">
+                                <rect x="4" y="16" width="128" height="52" rx="10"
+                                    class="fill-white stroke-zinc-300 dark:fill-zinc-900 dark:stroke-white/20"
+                                    stroke-width="1.5" />
+                                <text x="68" y="38" text-anchor="middle"
+                                    class="fill-zinc-900 font-mono text-[11px] font-bold dark:fill-white">Laravel
+                                    App</text>
+                                <text x="68" y="54" text-anchor="middle"
+                                    class="fill-zinc-500 font-mono text-[9.5px] dark:fill-zinc-400">API / Queue</text>
+
+                                <path d="M134 42h30m-5-5 5 5-5 5" class="stroke-amber-600 dark:stroke-amber-400"
+                                    stroke-width="1.8" fill="none" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+
+                                <rect x="168" y="16" width="128" height="52" rx="10"
+                                    class="fill-white stroke-amber-400/70 dark:fill-zinc-900 dark:stroke-amber-400/50"
+                                    stroke-width="1.5" />
+                                <text x="232" y="38" text-anchor="middle"
+                                    class="fill-zinc-900 font-mono text-[11px] font-bold dark:fill-white">AWS
+                                    SES</text>
+                                <text x="232" y="54" text-anchor="middle"
+                                    class="fill-zinc-500 font-mono text-[9.5px] dark:fill-zinc-400">Config Sets /
+                                    Tags</text>
+
+                                <path d="M298 42h30m-5-5 5 5-5 5" class="stroke-amber-600 dark:stroke-amber-400"
+                                    stroke-width="1.8" fill="none" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+
+                                <rect x="332" y="16" width="128" height="52" rx="10"
+                                    class="fill-white stroke-amber-400/70 dark:fill-zinc-900 dark:stroke-amber-400/50"
+                                    stroke-width="1.5" />
+                                <text x="396" y="38" text-anchor="middle"
+                                    class="fill-zinc-900 font-mono text-[11px] font-bold dark:fill-white">AWS
+                                    SNS</text>
+                                <text x="396" y="54" text-anchor="middle"
+                                    class="fill-zinc-500 font-mono text-[9.5px] dark:fill-zinc-400">6 Event
+                                    Webhooks</text>
+
+                                <path d="M462 42h30m-5-5 5 5-5 5" class="stroke-amber-600 dark:stroke-amber-400"
+                                    stroke-width="1.8" fill="none" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+
+                                <rect x="496" y="16" width="140" height="52" rx="10"
+                                    class="fill-white stroke-rose-400/70 dark:fill-zinc-900 dark:stroke-rose-400/50"
+                                    stroke-width="1.5" />
+                                <text x="566" y="38" text-anchor="middle"
+                                    class="fill-zinc-900 font-mono text-[11px] font-bold dark:fill-white">Monitor &amp;
+                                    Log</text>
+                                <text x="566" y="54" text-anchor="middle"
+                                    class="fill-zinc-500 font-mono text-[9.5px] dark:fill-zinc-400">Suppression
+                                    List</text>
+                            </svg>
+                            <p class="font-mono text-[10.5px] text-zinc-600 dark:text-zinc-400">
+                                Events: Delivery &middot; Bounce &middot; Complaint &middot; Open &middot; Click
+                                &middot; Reject
+                            </p>
+                        </div>
+                    
+                    <div class="flex flex-col gap-3">
+                        <h4
+                            class="font-mono text-xs font-semibold tracking-wider text-zinc-500 uppercase dark:text-zinc-400">
+                            Key Contributions</h4>
+                        <ul class="flex flex-col gap-2.5 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Designed and implemented an email notification system using AWS SES and SNS with Laravel.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Integrated AWS SNS webhooks to process email Delivery, Bounce, Complaint, Open, Click, and Reject events.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Developed APIs for email subscription, unsubscribe, suppression handling, and email verification workflows.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Configured SES Configuration Sets and Message Tags for email tracking and analytics.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Improved application usability through interactive dashboards and AI-assisted features.</span>
+                                </li>
+                                                    </ul>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2">
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                Laravel
+                            </span>
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                AWS SES
+                            </span>
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                AWS SNS
+                            </span>
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                Webhooks
+                            </span>
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                MySQL
+                            </span>
+                                            </div>
+                </div>
+            </div>
+        </dialog>
+            <dialog id="modal-fastag" class="project-modal"
+            aria-labelledby="modal-title-fastag">
+            <div
+                class="modal-panel flex max-h-[calc(100dvh-2.5rem)] flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-2xl dark:border-white/15 dark:bg-[#0f131c]">
+                <div
+                    class="flex items-start justify-between gap-4 border-b border-zinc-200 px-6 py-5 dark:border-white/10">
+                    <div class="flex flex-col gap-1">
+                        <span
+                            class="font-mono text-[11px] font-semibold tracking-wider text-rose-600 uppercase dark:text-rose-400">
+                            03 &middot; FinTech API Integration
+                        </span>
+                        <h3 id="modal-title-fastag"
+                            class="text-xl font-bold text-zinc-950 dark:text-white">
+                            FASTag Management Applications &amp; APIs
+                        </h3>
+                        <p class="font-mono text-xs text-zinc-500 dark:text-zinc-400">Vehicle &amp; Real-Time Transaction Processing</p>
+                    </div>
+                    <button type="button" data-close-modal aria-label="Close project details"
+                        class="inline-flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-zinc-200 text-zinc-500 transition hover:bg-zinc-100 hover:text-zinc-900 dark:border-white/10 dark:text-zinc-400 dark:hover:bg-white/10 dark:hover:text-white">
+                        <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <path d="M6 6l12 12M18 6l-12 12" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="flex flex-col gap-6 overflow-y-auto px-6 py-6">
+                    <p class="text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+                        Integrated FASTag service APIs for vehicle onboarding and real-time transaction tracking with secure auth, strict validation, and Postman-verified performance.
+                    </p>
+
+                    
+                    <div class="flex flex-col gap-3">
+                        <h4
+                            class="font-mono text-xs font-semibold tracking-wider text-zinc-500 uppercase dark:text-zinc-400">
+                            Key Contributions</h4>
+                        <ul class="flex flex-col gap-2.5 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Integrated FASTag service APIs using Laravel for vehicle and transaction management.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Implemented secure API authentication, request validation, and error handling mechanisms.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Developed backend modules for real-time FASTag transaction processing and status tracking.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Conducted API testing and performance optimization using Postman.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Collaborated with cross-functional teams to ensure reliable API integration and deployment.</span>
+                                </li>
+                                                    </ul>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2">
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                Laravel
+                            </span>
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                REST APIs
+                            </span>
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                MySQL
+                            </span>
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                Postman
+                            </span>
+                                            </div>
+                </div>
+            </div>
+        </dialog>
+            <dialog id="modal-pan" class="project-modal"
+            aria-labelledby="modal-title-pan">
+            <div
+                class="modal-panel flex max-h-[calc(100dvh-2.5rem)] flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-2xl dark:border-white/15 dark:bg-[#0f131c]">
+                <div
+                    class="flex items-start justify-between gap-4 border-b border-zinc-200 px-6 py-5 dark:border-white/10">
+                    <div class="flex flex-col gap-1">
+                        <span
+                            class="font-mono text-[11px] font-semibold tracking-wider text-rose-600 uppercase dark:text-rose-400">
+                            04 &middot; Service Workflow Platform
+                        </span>
+                        <h3 id="modal-title-pan"
+                            class="text-xl font-bold text-zinc-950 dark:text-white">
+                            PAN Management Application
+                        </h3>
+                        <p class="font-mono text-xs text-zinc-500 dark:text-zinc-400">Customer Registration &amp; Document Workflows</p>
+                    </div>
+                    <button type="button" data-close-modal aria-label="Close project details"
+                        class="inline-flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-zinc-200 text-zinc-500 transition hover:bg-zinc-100 hover:text-zinc-900 dark:border-white/10 dark:text-zinc-400 dark:hover:bg-white/10 dark:hover:text-white">
+                        <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <path d="M6 6l12 12M18 6l-12 12" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="flex flex-col gap-6 overflow-y-auto px-6 py-6">
+                    <p class="text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+                        Secure Laravel REST APIs powering PAN application processing, status tracking, customer registration, and document management.
+                    </p>
+
+                    
+                    <div class="flex flex-col gap-3">
+                        <h4
+                            class="font-mono text-xs font-semibold tracking-wider text-zinc-500 uppercase dark:text-zinc-400">
+                            Key Contributions</h4>
+                        <ul class="flex flex-col gap-2.5 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Developed Laravel-based REST APIs for PAN application processing and status tracking.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Designed and implemented secure workflows for customer registration and document management.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Performed API testing, validation, and debugging using Postman.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Optimized database queries and backend processes to improve system performance and reliability.</span>
+                                </li>
+                                                    </ul>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2">
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                Laravel
+                            </span>
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                REST APIs
+                            </span>
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                MySQL
+                            </span>
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                Postman
+                            </span>
+                                            </div>
+                </div>
+            </div>
+        </dialog>
+            <dialog id="modal-flutter" class="project-modal"
+            aria-labelledby="modal-title-flutter">
+            <div
+                class="modal-panel flex max-h-[calc(100dvh-2.5rem)] flex-col overflow-hidden rounded-2xl border border-zinc-200 bg-white shadow-2xl dark:border-white/15 dark:bg-[#0f131c]">
+                <div
+                    class="flex items-start justify-between gap-4 border-b border-zinc-200 px-6 py-5 dark:border-white/10">
+                    <div class="flex flex-col gap-1">
+                        <span
+                            class="font-mono text-[11px] font-semibold tracking-wider text-rose-600 uppercase dark:text-rose-400">
+                            05 &middot; Mobile App
+                        </span>
+                        <h3 id="modal-title-flutter"
+                            class="text-xl font-bold text-zinc-950 dark:text-white">
+                            Flutter Mobile Application
+                        </h3>
+                        <p class="font-mono text-xs text-zinc-500 dark:text-zinc-400">Cross-Platform API-Connected App</p>
+                    </div>
+                    <button type="button" data-close-modal aria-label="Close project details"
+                        class="inline-flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-zinc-200 text-zinc-500 transition hover:bg-zinc-100 hover:text-zinc-900 dark:border-white/10 dark:text-zinc-400 dark:hover:bg-white/10 dark:hover:text-white">
+                        <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <path d="M6 6l12 12M18 6l-12 12" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="flex flex-col gap-6 overflow-y-auto px-6 py-6">
+                    <p class="text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+                        Cross-platform mobile application built with reusable Flutter UI components, structured state management, and optimized REST API synchronization.
+                    </p>
+
+                    
+                    <div class="flex flex-col gap-3">
+                        <h4
+                            class="font-mono text-xs font-semibold tracking-wider text-zinc-500 uppercase dark:text-zinc-400">
+                            Key Contributions</h4>
+                        <ul class="flex flex-col gap-2.5 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Developed a cross-platform mobile application using Flutter and REST APIs.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Integrated backend services for real-time data retrieval and submission.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Implemented reusable UI components and state management for scalable development.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Enhanced application performance through optimized API calls and efficient data handling.</span>
+                                </li>
+                                                            <li class="flex items-start gap-2.5">
+                                    <span class="mt-2 size-1.5 shrink-0 rounded-full bg-rose-500"
+                                        aria-hidden="true"></span>
+                                    <span>Collaborated with backend teams to ensure seamless frontend-backend integration.</span>
+                                </li>
+                                                    </ul>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2">
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                Flutter
+                            </span>
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                REST APIs
+                            </span>
+                                                    <span
+                                class="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 font-mono text-xs text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200">
+                                State Management
+                            </span>
+                                            </div>
+                </div>
+            </div>
+        </dialog>
+    
+    
+    <div id="portfolio-toast" role="status" aria-live="polite"
+        class="pointer-events-none fixed right-5 bottom-5 z-50 translate-y-2 rounded-xl border border-white/10 bg-zinc-900 px-4 py-2.5 font-mono text-xs text-white opacity-0 shadow-lg transition-all duration-200 dark:bg-white dark:text-zinc-950">
+    </div>
+</body>
+
+</html>
